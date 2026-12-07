@@ -1,0 +1,19 @@
+{
+  "README.txt": "9b82636081646eeb4424928cb0574d8844384cf2ec5f6814487bb1c20f5cd647",
+  "colors.csv.gz": "3bae6abd1a7f94855db3eccc4bb88571a037122f4c51d404f5829588a68dadb1",
+  "engine-v2.zip": "1f5c6525d573473125b87385c0fe099ebc8c18f47a7f375892b337a3d55e4a8f",
+  "engine.zip": "1f5c6525d573473125b87385c0fe099ebc8c18f47a7f375892b337a3d55e4a8f",
+  "inventories.csv.gz": "589c8c7de3b0b667ff6c4d539a19e6f079824a8bfe82a54192682260f768dc1c",
+  "inventory_minifigs.csv.gz": "dc3adbbcd5dad5000ef89a4095d884ac94fd5bce160ca3e27bce461db9c90d1d",
+  "inventory_parts.csv.gz": "7a7563ff0ce40e614a6bfcd0fb29631b5aef1e6f3aa7e98aafa9ec549f36de7e",
+  "inventory_sets.csv.gz": "a8aa1992c3982bd8f29ddf84e5a673ef5dd728c4b9ce9ed61b10ab1ec22cfbc1",
+  "ldraw-00": "c8c0692c69ed70a672637f5b64eb44506cc039e70b4a8e61be2e39ec33342605",
+  "ldraw-01": "00a39953930c3ccb4638649f8cec2f98fbc8b7ca6fec8574ee060c1ed5296c27",
+  "ldraw-02": "7040fe95efcfbd8fced55519f886d79a31450a6928d8e4b1acf556e99e75abdb",
+  "ldraw-03": "33d8ef1352c90686ac3a2e02df051a3267bf559b137abde0101f1c8084c0ecdf",
+  "networkx-3.4.2-py3-none-any.whl": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f",
+  "part_categories.csv.gz": "062ba5615b8c9619d3b12958c1056d47c16ccb05c6264b838b28f8dc79b2ecec",
+  "parts.csv.gz": "f06107e2f385927912d0647b2e500279f48cfb636c9efd0f036e328cf4b1f1ba",
+  "sets.csv.gz": "0a3e0961f381bf1c3ad2c66c23297dd33e1a9c08e94eb74fbf1f957de412ccd4",
+  "trimesh-5.2.1-py3-none-any.whl": "ba4b5dbdf030bbffbb6337d9c67595435a8d1f224f23eb6500e9662f42a3c5df"
+}
